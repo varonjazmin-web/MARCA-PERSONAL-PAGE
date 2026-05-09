@@ -1,0 +1,110 @@
+.section {
+  padding: var(--section-py) var(--section-px);
+  background: linear-gradient(180deg, transparent 0%, rgba(11, 9, 64, 0.4) 50%, transparent 100%);
+}
+
+.inner { max-width: 1280px; margin: 0 auto; }
+
+.header {
+  text-align: center;
+  max-width: 600px;
+  margin: 0 auto 4rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+.title {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 3.5vw, 2.8rem);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+}
+
+.accent {
+  background: linear-gradient(135deg, var(--c-steel), var(--c-ice));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.sub {
+  color: var(--c-text-dim);
+  font-size: 1rem;
+  line-height: 1.7;
+  font-weight: 300;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+.card {
+  cursor: default;
+}
+
+.cardInner {
+  background: var(--c-surface);
+  border: 1px solid var(--c-border);
+  border-radius: 20px;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  backdrop-filter: blur(12px);
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+  height: 100%;
+}
+
+.card:hover .cardInner {
+  border-color: var(--c-border-h);
+  box-shadow: 0 20px 50px rgba(11, 9, 64, 0.5), 0 0 0 1px rgba(132, 201, 217, 0.1) inset;
+}
+
+.iconWrap {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  background: rgba(132, 201, 217, 0.1);
+  border: 1px solid rgba(132, 201, 217, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cardTitle {
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--c-text);
+}
+
+.cardDesc {
+  font-size: 0.92rem;
+  color: var(--c-text-dim);
+  line-height: 1.75;
+  font-weight: 300;
+  flex: 1;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-top: 0.5rem;
+}
+
+.tag {
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+  color: var(--c-sky);
+  background: rgba(96, 164, 191, 0.1);
+  border: 1px solid rgba(96, 164, 191, 0.2);
+  padding: 0.25rem 0.65rem;
+  border-radius: 100px;
+}
