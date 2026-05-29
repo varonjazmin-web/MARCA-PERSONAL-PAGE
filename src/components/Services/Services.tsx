@@ -1,12 +1,12 @@
 import { useRef } from 'react'
 import { motion, useInView } from 'framer-motion'
-import { Target, Users, Briefcase, Award } from 'lucide-react'
+import { Target, Users, Briefcase, Award, LucideIcon } from 'lucide-react'
 import SectionLabel from '../UI/SectionLabel'
 import { SERVICES } from '../../data'
 import { fadeUp, staggerContainer, cardHover } from '../../animations/variants'
 import styles from './Services.module.css'
 
-const ICONS: Record<string, React.ComponentType<{ size?: number; color?: string }>> = {
+const ICONS: Record<string, LucideIcon> = {
   Target, Users, Briefcase, Award,
 }
 
